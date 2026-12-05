@@ -9,7 +9,7 @@ A quick-to-play endless runner set in Antarctica. Guide a lone penguin over ice 
 
 ## 🌐 Demo
 
-**[👉 Play Now: https://efekrbas.github.io/nihilist-penguin/](https://efekrbas.github.io/nihilist-penguin/)**
+**[👉 Play Now: https://efekrbas.github.io/nihilist-penguin/](https://efekirbas.github.io/nihilist-penguin/)**
 
 ## 🎮 About
 
